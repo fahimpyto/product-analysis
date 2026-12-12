@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Aniqa">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c2406c"/>
+      <stop offset="1" stop-color="#7c2242"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.28" cy="0.18" r="0.8">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="118" fill="url(#bg)"/>
+  <rect width="512" height="512" rx="118" fill="url(#glow)"/>
+  <path d="M256 134c-17 0-32 8-42 19l-15 18c-5 6-1 14 7 13l20-3v46l-48 123c-9 24 9 49 35 49h86c26 0 44-25 35-49l-48-123v-46l20 3c8 1 12-7 7-13l-15-18c-10-11-25-19-42-19z" fill="#fff8f4"/>
+  <path d="M256 134c-17 0-32 8-42 19l-15 18c-5 6-1 14 7 13l20-3v12c10 6 20 9 30 9s20-3 30-9v-12l20 3c8 1 12-7 7-13l-15-18c-10-11-25-19-42-19z" fill="#ffffff" opacity="0.55"/>
+</svg>
