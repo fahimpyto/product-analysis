@@ -42,7 +42,7 @@ function Field({
 }
 
 const inputClass =
-  "h-12 w-full rounded-2xl border border-stone-200 bg-white px-4 text-[15px] text-stone-900 outline-none transition placeholder:text-stone-300 focus:border-brand-400 focus:ring-4 focus:ring-brand-100";
+  "h-12 w-full rounded-2xl border border-stone-200 bg-white px-4 text-base text-stone-900 outline-none transition placeholder:text-stone-300 focus:border-brand-400 focus:ring-4 focus:ring-brand-100";
 
 export default function ProductForm({ product }: { product?: Product }) {
   const router = useRouter();

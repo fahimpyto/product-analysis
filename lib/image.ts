@@ -24,8 +24,8 @@ function loadImage(file: File): Promise<HTMLImageElement> {
  */
 export async function compressImage(
   file: File,
-  maxSize = 900,
-  quality = 0.72,
+  maxSize = 760,
+  quality = 0.7,
 ): Promise<string> {
   if (!file.type.startsWith("image/")) {
     throw new Error("Please choose an image file.");

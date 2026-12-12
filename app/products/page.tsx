@@ -113,7 +113,7 @@ function ProductsContent() {
               value={query}
               onChange={(event) => setQuery(event.target.value)}
               placeholder="Search name or UID"
-              className="h-12 w-full rounded-2xl border border-stone-200 bg-white pl-10 pr-10 text-[15px] outline-none transition placeholder:text-stone-400 focus:border-brand-400 focus:ring-4 focus:ring-brand-100"
+              className="h-12 w-full rounded-2xl border border-stone-200 bg-white pl-10 pr-10 text-base outline-none transition placeholder:text-stone-400 focus:border-brand-400 focus:ring-4 focus:ring-brand-100"
               inputMode="search"
               enterKeyHint="search"
             />

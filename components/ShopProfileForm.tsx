@@ -33,7 +33,7 @@ export default function ShopProfileForm({ settings }: { settings: Settings }) {
             id="shopName"
             value={shopName}
             onChange={(event) => setShopName(event.target.value)}
-            className="h-12 w-full rounded-2xl border border-stone-200 bg-white px-4 text-[15px] outline-none transition focus:border-brand-400 focus:ring-4 focus:ring-brand-100"
+            className="h-12 w-full rounded-2xl border border-stone-200 bg-white px-4 text-base outline-none transition focus:border-brand-400 focus:ring-4 focus:ring-brand-100"
             placeholder="Aniqa"
           />
         </div>
@@ -49,7 +49,7 @@ export default function ShopProfileForm({ settings }: { settings: Settings }) {
             value={currency}
             onChange={(event) => setCurrency(event.target.value)}
             maxLength={4}
-            className="h-12 w-full rounded-2xl border border-stone-200 bg-white px-4 text-[15px] outline-none transition focus:border-brand-400 focus:ring-4 focus:ring-brand-100"
+            className="h-12 w-full rounded-2xl border border-stone-200 bg-white px-4 text-base outline-none transition focus:border-brand-400 focus:ring-4 focus:ring-brand-100"
             placeholder="৳"
           />
         </div>
