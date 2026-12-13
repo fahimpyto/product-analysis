@@ -55,13 +55,13 @@ export default function ProductCard({
               <Package size={11} />
               {outOfStock ? "Out of stock" : `${product.stock} in stock`}
             </span>
-            <span className="text-[11px] text-stone-400">
+            <span className="text-[11px] text-stone-600">
               {product.impressions} views
             </span>
-            <span className="text-[11px] text-stone-400">
+            <span className="text-[11px] text-stone-600">
               {product.orders} orders
             </span>
-            <span className="text-[11px] text-stone-400">
+            <span className="text-[11px] text-stone-600">
               {product.sold} sold
             </span>
           </div>

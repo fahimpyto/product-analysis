@@ -163,7 +163,7 @@ export default function ReportsPage() {
       />
 
       <div className="px-5">
-        <div className="grid grid-cols-4 gap-1 rounded-2xl bg-stone-200/60 p-1">
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-1 rounded-2xl bg-stone-200/60 p-1">
           {(Object.keys(PERIOD_LABELS) as Period[]).map((key) => (
             <button
               key={key}
@@ -228,7 +228,7 @@ export default function ReportsPage() {
               <p className="mt-2 truncate text-xl font-semibold tabular-nums leading-tight">
                 {stat.value}
               </p>
-              <p className="mt-0.5 truncate text-[10px] text-stone-400">
+              <p className="mt-0.5 truncate text-[10px] text-stone-500">
                 {stat.sub}
               </p>
             </div>

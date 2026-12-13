@@ -78,7 +78,7 @@ export default function DashboardPage() {
             <h1 className="mt-1 text-2xl font-semibold tracking-tight">
               {settings.shopName}
             </h1>
-            <p className="mt-0.5 text-sm text-stone-500">
+            <p className="mt-0.5 text-sm text-stone-600">
               Let’s record your first dress.
             </p>
           </div>
@@ -130,7 +130,7 @@ export default function DashboardPage() {
           <h1 className="mt-1 text-2xl font-semibold tracking-tight">
             {greeting()}
           </h1>
-          <p className="mt-0.5 text-sm text-stone-500">
+          <p className="mt-0.5 text-sm text-stone-600">
             {settings.shopName} · here’s today at a glance
           </p>
         </div>
@@ -149,7 +149,7 @@ export default function DashboardPage() {
           <div className="pointer-events-none absolute -bottom-16 -left-8 h-36 w-36 rounded-full bg-white/5" />
 
           <div className="relative">
-            <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-white/70">
+            <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-white">
               Sales today
             </p>
             <p className="mt-1 text-[34px] font-semibold leading-none tracking-tight tabular-nums">
@@ -159,26 +159,26 @@ export default function DashboardPage() {
               {soldToday} sold · est. profit {money(profitToday, settings.currency)}
             </p>
 
-            <div className="mt-4 grid grid-cols-3 gap-2 text-center">
-              <div className="rounded-2xl bg-white/10 py-2.5 backdrop-blur-sm">
+            <div className="mt-4 grid grid-cols-2 sm:grid-cols-3 gap-2 text-center">
+              <div className="rounded-2xl bg-white/20 py-2.5 backdrop-blur-sm">
                 <p className="text-lg font-semibold tabular-nums">
                   {count("impression")}
                 </p>
-                <p className="text-[10px] uppercase tracking-wider text-white/60">
+                <p className="text-[10px] uppercase tracking-wider text-white">
                   Views
                 </p>
               </div>
-              <div className="rounded-2xl bg-white/10 py-2.5 backdrop-blur-sm">
+              <div className="rounded-2xl bg-white/20 py-2.5 backdrop-blur-sm">
                 <p className="text-lg font-semibold tabular-nums">
                   {count("order")}
                 </p>
-                <p className="text-[10px] uppercase tracking-wider text-white/60">
+                <p className="text-[10px] uppercase tracking-wider text-white">
                   Orders
                 </p>
               </div>
-              <div className="rounded-2xl bg-white/10 py-2.5 backdrop-blur-sm">
+              <div className="rounded-2xl bg-white/20 py-2.5 backdrop-blur-sm">
                 <p className="text-lg font-semibold tabular-nums">{soldToday}</p>
-                <p className="text-[10px] uppercase tracking-wider text-white/60">
+                <p className="text-[10px] uppercase tracking-wider text-white">
                   Sold
                 </p>
               </div>

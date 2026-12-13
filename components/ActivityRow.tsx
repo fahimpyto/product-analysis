@@ -80,9 +80,9 @@ export default function ActivityRow({
             {log.productName}
           </p>
         ) : null}
-        <p className={`text-[11px] text-stone-500 ${showProduct ? "mt-0.5" : ""}`}>
+        <p className={`text-[11px] text-stone-600 ${showProduct ? "mt-0.5" : ""}`}>
           {meta.label(log.quantity)}
-          <span className="text-stone-300"> · </span>
+          <span className="text-stone-400"> · </span>
           {relativeTime(log.at)}
         </p>
       </div>

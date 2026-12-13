@@ -29,7 +29,7 @@ export default function PageHeader({
         <div className="min-w-0 flex-1">
           <h1 className="truncate text-xl font-semibold tracking-tight">{title}</h1>
           {subtitle ? (
-            <p className="truncate text-xs text-stone-500">{subtitle}</p>
+            <p className="truncate text-xs text-stone-600">{subtitle}</p>
           ) : null}
         </div>
         {action}
